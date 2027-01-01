@@ -1,0 +1,19 @@
+# Clearmark
+
+> Independent GEO (Generative Engine Optimization) and AEO (Answer Engine Optimization) consulting for Indian D2C brands and Shopify agencies.
+
+## What Clearmark Delivers
+- Fixed-scope 1-page AI search visibility scorecards across ChatGPT, Perplexity, Claude, Gemini, and Google AI Overviews.
+- Validated Product, Organization, and FAQPage JSON-LD schema packs ready to paste.
+- Answer-first FAQ copy tailored for real Indian D2C buyer queries.
+- Lightweight `llms.txt` summaries and third-party citation checklists.
+- Zero logins required, 3–4 day fixed turnaround, no long monthly retainers.
+
+## Pricing
+- Starter GEO / AEO Fix-Pack (Founding Client Rate): ₹4,999 one-time (regular ₹10,000).
+- White-Label Audit Partner (for Shopify & D2C agencies): Custom per-audit pricing.
+
+## Contact
+- Website: https://clearmark-in.netlify.app/
+- Email: jatinbatham39@gmail.com
+- Founder: Jatin Batham (https://www.linkedin.com/in/jatin-batham-b039a3459/)
