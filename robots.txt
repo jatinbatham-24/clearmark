@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: ClaudeBot
 Allow: /
+
+Sitemap: https://jatinbatham-24.github.io/clearmark/sitemap.xml
